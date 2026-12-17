@@ -17,5 +17,10 @@
     "api:test:e2e": "pnpm --filter api test:e2e",
     "api:lint": "pnpm --filter api lint",
     "api:format": "pnpm --filter api format"
+  },
+  "pnpm": {
+    "overrides": {
+      "jsdom": "26.1.0"
+    }
   }
 }
