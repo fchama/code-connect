@@ -4,9 +4,11 @@
   "private": true,
   "packageManager": "pnpm@10.25.0",
   "scripts": {
+    "dev": "pnpm -r --parallel dev",
     "web:dev": "pnpm --filter web dev",
     "web:build": "pnpm --filter web build",
     "web:lint": "pnpm --filter web lint",
+    "web:test": "pnpm --filter web test",
     "web:preview": "pnpm --filter web preview",
     "api:dev": "pnpm --filter api start:dev",
     "api:start": "pnpm --filter api start",
@@ -15,5 +17,10 @@
     "api:test:e2e": "pnpm --filter api test:e2e",
     "api:lint": "pnpm --filter api lint",
     "api:format": "pnpm --filter api format"
+  },
+  "pnpm": {
+    "overrides": {
+      "jsdom": "26.1.0"
+    }
   }
 }
